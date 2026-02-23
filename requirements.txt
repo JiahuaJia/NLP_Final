@@ -1,0 +1,4 @@
+flask
+openai
+yfinance
+pandas
